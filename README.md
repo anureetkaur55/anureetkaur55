@@ -1,5 +1,5 @@
 # 💫 About Me:
-i am currently working on a python project <br>i am currently learning full stack <br>i am good at c and python and intermediate in c++<br>i am going to start c project soon<br>currently i am appling to paid interships in python programming <br>i love learning new technology
+i am currently working on a python project <br>i am currently learning full stack <br>i am good at c and python and intermediate in c++<br>i love learning new technology
 
 
 ## 🌐 Socials:
